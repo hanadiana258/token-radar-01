@@ -34,7 +34,7 @@ export const MODEL: ModelConstants = {
   youth_tilt: 1.15,
   youth_days: 365,
   farmer_allocation: 0.1,
-  weeks: 8,
+  weeks: 6,
 };
 
 export const MODEL_VERSION = 'wage-radar-1';
